@@ -1,0 +1,11 @@
+{
+  "submission_id": "3f2b8c1e-7d4a-4e9b-9a61-2c5d8e0f1a47",
+  "source": "web_form",
+  "submitted_at": "2026-12-09T10:15:30.000Z",
+  "reporter_name": "Jane Example",
+  "reporter_email": "jane.example@example.com",
+  "patient_age": 34,
+  "patient_sex": "Female",
+  "drug_name": "Paracetamol 650 mg twice daily",
+  "reaction_description": "Itchy red rash on both arms about two hours after the second dose. Stopped the medicine; rash fading after one day, no breathing problems."
+}
